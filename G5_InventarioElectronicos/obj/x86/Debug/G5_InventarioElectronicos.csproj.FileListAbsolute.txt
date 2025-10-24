@@ -1,0 +1,8 @@
+C:\Users\novoa\OneDrive\Documentos\G5_InventarioElectronicos\G5_InventarioElectronicos\G5_InventarioElectronicos\bin\Debug\G5_InventarioElectronicos.exe.config
+C:\Users\novoa\OneDrive\Documentos\G5_InventarioElectronicos\G5_InventarioElectronicos\G5_InventarioElectronicos\bin\Debug\G5_InventarioElectronicos.exe
+C:\Users\novoa\OneDrive\Documentos\G5_InventarioElectronicos\G5_InventarioElectronicos\G5_InventarioElectronicos\bin\Debug\G5_InventarioElectronicos.pdb
+C:\Users\novoa\OneDrive\Documentos\G5_InventarioElectronicos\G5_InventarioElectronicos\G5_InventarioElectronicos\obj\x86\Debug\G5_InventarioElectronicos.csproj.AssemblyReference.cache
+C:\Users\novoa\OneDrive\Documentos\G5_InventarioElectronicos\G5_InventarioElectronicos\G5_InventarioElectronicos\obj\x86\Debug\G5_InventarioElectronicos.csproj.CoreCompileInputs.cache
+C:\Users\novoa\OneDrive\Documentos\G5_InventarioElectronicos\G5_InventarioElectronicos\G5_InventarioElectronicos\obj\x86\Debug\G5_InventarioElectronicos.exe
+C:\Users\novoa\OneDrive\Documentos\G5_InventarioElectronicos\G5_InventarioElectronicos\G5_InventarioElectronicos\obj\x86\Debug\G5_InventarioElectronicos.pdb
+C:\Users\novoa\OneDrive\Documentos\G5_InventarioElectronicos\G5_InventarioElectronicos\G5_InventarioElectronicos\obj\x86\Debug\G5_InventarioElectronicos.exe.config
